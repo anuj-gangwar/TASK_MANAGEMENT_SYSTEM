@@ -15,3 +15,6 @@ The Task Management System is a web-based application built using Django (Python
 🔹 Frontend: HTML, CSS
 🔹 Database: SQLite / PostgreSQL (Customizable)
 🔹 Version Control: Git & GitHub
+
+
+
